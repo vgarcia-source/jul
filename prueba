@@ -1,0 +1,288 @@
+<!-- MENSAJE DE CUMPLEAÑOS -->
+
+<section class="section">
+
+<h2>🎂 Feliz Cumpleaños Mi Niña 🎂</h2>
+
+<div class="letter">
+
+<p>
+Hoy cumples 18 años.
+</p>
+
+<br>
+
+<p>
+Y aunque podría haberte escrito simplemente una carta o hacerte un regalo más,
+he querido dedicarte algo diferente.
+</p>
+
+<p>
+Un pequeño rincón de Internet creado exclusivamente para ti.
+</p>
+
+<p>
+Porque eres una persona única y mereces algo único.
+</p>
+
+</div>
+
+</section>
+
+<!-- RAZONES -->
+
+<section class="section">
+
+<h2>💗 Razones Por Las Que Te Quiero 💗</h2>
+
+<div class="card">❤️ Porque tu sonrisa ilumina mis días.</div>
+
+<div class="card">❤️ Porque cada momento contigo se vuelve especial.</div>
+
+<div class="card">❤️ Porque eres la persona con la que más me gusta hablar.</div>
+
+<div class="card">❤️ Porque consigues sacarme una sonrisa incluso cuando no tengo ganas.</div>
+
+<div class="card">❤️ Porque siempre eres tú misma.</div>
+
+<div class="card">❤️ Porque eres mi lugar favorito.</div>
+
+<div class="card">❤️ Porque haces mejor mi vida.</div>
+
+</section>
+
+<!-- TIEMPO JUNTOS -->
+
+<section class="section">
+
+<h2>⏳ Nuestro Tiempo Juntos ⏳</h2>
+
+<div class="card">
+
+<h3 id="diasJuntos">
+Muchos días ❤️
+</h3>
+
+<p>
+Y espero que sean muchísimos más.
+</p>
+
+</div>
+
+</section>
+
+<!-- PREMIOS -->
+
+<section class="section">
+
+<h2>🏆 Premios Oficiales de Juls 🏆</h2>
+
+<div class="card">
+🥇 Mejor sonrisa del universo
+</div>
+
+<div class="card">
+🥇 Reina mundial de las cotorras
+</div>
+
+<div class="card">
+🥇 Persona favorita
+</div>
+
+<div class="card">
+🥇 Mejor compañera de aventuras
+</div>
+
+<div class="card">
+🥇 Dueña de mi corazón
+</div>
+
+</section>
+
+<!-- SUEÑOS -->
+
+<section class="section">
+
+<h2>🌎 Cosas Que Quiero Hacer Contigo 🌎</h2>
+
+<div class="card">
+✅ Ver más atardeceres contigo
+</div>
+
+<div class="card">
+✅ Viajar a lugares nuevos
+</div>
+
+<div class="card">
+✅ Crear miles de recuerdos
+</div>
+
+<div class="card">
+✅ Reírnos hasta que nos duela la barriga
+</div>
+
+<div class="card">
+✅ Seguir celebrando cumpleaños juntos
+</div>
+
+<div class="card">
+✅ Seguir construyendo nuestra historia
+</div>
+
+</section>
+
+<!-- MENSAJE RANDOM -->
+
+<section class="section">
+
+<h2>💌 Mensaje Sorpresa 💌</h2>
+
+<button class="btn"
+onclick="mensajeRandom()">
+Abrir Mensaje
+</button>
+
+<p id="mensajeRandom"
+style="margin-top:25px;font-size:1.4rem;font-weight:bold;">
+</p>
+
+</section>
+
+<!-- LIBRO DE RECUERDOS -->
+
+<section class="section">
+
+<h2>📖 Nuestro Libro 📖</h2>
+
+<div class="card">
+
+<h3>Capítulo 1</h3>
+
+<p>
+El día que apareciste en mi vida.
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>Capítulo 2</h3>
+
+<p>
+Las primeras conversaciones interminables.
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>Capítulo 3</h3>
+
+<p>
+Las primeras risas juntos.
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>Capítulo 4</h3>
+
+<p>
+Los recuerdos que ya hemos creado.
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>Capítulo 5</h3>
+
+<p>
+Todo lo que todavía queda por vivir.
+</p>
+
+</div>
+
+</section>
+
+<!-- CURIOSIDADES -->
+
+<section class="section">
+
+<h2>🤭 Cosas Que Quizás No Sabías 🤭</h2>
+
+<div class="card">
+💗 Siempre revisito nuestras fotos.
+</div>
+
+<div class="card">
+💗 Me acuerdo de detalles que probablemente tú ni recuerdes.
+</div>
+
+<div class="card">
+💗 Hay días que una simple foto tuya me arregla el día.
+</div>
+
+<div class="card">
+💗 Sigues siendo una de las personas más importantes de mi vida.
+</div>
+
+</section>
+
+<!-- CARTA SECRETA -->
+
+<section class="section">
+
+<h2>🔒 Carta Secreta 🔒</h2>
+
+<button class="btn"
+onclick="mostrarCarta()">
+Abrir Carta
+</button>
+
+<div id="cartaSecreta"
+class="letter"
+style="display:none;margin-top:30px;">
+
+<p>
+Si has llegado hasta aquí significa que has recorrido toda esta pequeña web.
+</p>
+
+<br>
+
+<p>
+Quiero que sepas que cada línea que hay aquí tiene una razón.
+</p>
+
+<p>
+No quería regalarte simplemente algo material.
+</p>
+
+<p>
+Quería regalarte tiempo.
+</p>
+
+<p>
+Porque para mí eres una persona que merece que alguien dedique horas enteras simplemente para verla sonreír.
+</p>
+
+<br>
+
+<p>
+Puede que esto sea solamente una página web.
+</p>
+
+<p>
+Pero detrás de cada línea de código hay una persona que te quiere muchísimo.
+</p>
+
+<br>
+
+<p>
+❤️ Feliz cumpleaños ❤️
+</p>
+
+</div>
+
+</section>
