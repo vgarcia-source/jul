@@ -1,288 +1,410 @@
-<!-- MENSAJE DE CUMPLEAÑOS -->
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Para Mi Princesa 💗</title>
 
-<section class="section">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&family=Dancing+Script:wght@700&display=swap" rel="stylesheet">
 
-<h2>🎂 Feliz Cumpleaños Mi Niña 🎂</h2>
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
 
-<div class="letter">
+html{
+  scroll-behavior:smooth;
+}
 
-<p>
-Hoy cumples 18 años.
-</p>
+body{
+  font-family:'Poppins',sans-serif;
+  background:#fff7f9;
+  color:#333;
+  overflow-x:hidden;
+}
 
-<br>
+.hero{
+  height:100vh;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+  padding:20px;
+  background:linear-gradient(135deg, #ff758f, #ff8fa3, #ffc2d1);
+  color:white;
+  position:relative;
+}
 
-<p>
-Y aunque podría haberte escrito simplemente una carta o hacerte un regalo más,
-he querido dedicarte algo diferente.
-</p>
+.hero h1{
+  font-family:'Dancing Script',cursive;
+  font-size:4.5rem;
+  margin-bottom:20px;
+  text-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
 
-<p>
-Un pequeño rincón de Internet creado exclusivamente para ti.
-</p>
+.hero p{
+  font-size:1.2rem;
+  max-width:400px;
+  line-height: 1.6;
+}
 
-<p>
-Porque eres una persona única y mereces algo único.
-</p>
+.btn{
+  margin-top:30px;
+  padding:15px 35px;
+  border:none;
+  border-radius:40px;
+  background:white;
+  color:#ff4d6d;
+  font-size:1rem;
+  font-weight:bold;
+  cursor:pointer;
+  text-decoration:none;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  transition: transform 0.3s, background 0.3s;
+}
 
-</div>
+.btn:hover{
+  transform: scale(1.05);
+  background: #fff0f3;
+}
 
+.section{
+  padding:80px 20px;
+  text-align:center;
+  max-width: 1000px;
+  margin: auto;
+}
+
+.section h2{
+  font-family:'Dancing Script',cursive;
+  font-size:3.5rem;
+  margin-bottom:40px;
+  color:#ff4d6d;
+}
+
+.timeline{
+  max-width:700px;
+  margin:auto;
+}
+
+.card{
+  background:white;
+  margin:25px 0;
+  padding:30px;
+  border-radius:20px;
+  box-shadow:0 10px 25px rgba(0,0,0,0.06);
+  text-align: left;
+  border-left: 5px solid #ff758f;
+}
+
+.card h3{
+  color:#ff4d6d;
+  margin-bottom:12px;
+  font-size: 1.4rem;
+}
+
+.card p {
+  line-height: 1.7;
+  color: #555;
+}
+
+/* Rejilla de fotos ampliada */
+.gallery{
+  display:grid;
+  grid-template-columns:repeat(auto-fit, minmax(220px, 1fr));
+  gap:20px;
+  padding: 0 10px;
+}
+
+.gallery-item {
+  background: white;
+  padding: 10px;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+
+.gallery img{
+  width:100%;
+  aspect-ratio:1;
+  object-fit:cover;
+  border-radius:10px;
+  transition:.3s;
+}
+
+.gallery img:hover{
+  transform:scale(1.03);
+}
+
+.gallery-item p {
+  margin-top: 10px;
+  font-size: 0.9rem;
+  color: #666;
+}
+
+/* Razones por las que te quiero */
+.reasons-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.reason-card {
+  background: white;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.05);
+  font-weight: 600;
+  color: #ff4d6d;
+}
+
+.reason-card span {
+  display: block;
+  font-weight: 300;
+  color: #666;
+  font-size: 0.95rem;
+  margin-top: 8px;
+}
+
+.letter{
+  max-width:750px;
+  margin:auto;
+  background:white;
+  padding:40px;
+  border-radius:20px;
+  text-align:left;
+  line-height:1.9;
+  box-shadow:0 10px 25px rgba(0,0,0,0.06);
+  font-size: 1.05rem;
+}
+
+.counter{
+  font-size:2.2rem;
+  font-weight:bold;
+  color:#ff4d6d;
+  background: white;
+  display: inline-block;
+  padding: 20px 40px;
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+}
+
+.final{
+  background:linear-gradient(135deg, #ff758f, #ff8fa3);
+  color:white;
+  padding:100px 20px;
+  text-align:center;
+}
+
+.final h2{
+  font-family:'Dancing Script',cursive;
+  font-size:4rem;
+  margin-bottom:20px;
+  color: white;
+}
+
+.hearts{
+  position:fixed;
+  width:100%;
+  height:100%;
+  pointer-events:none;
+  top:0;
+  left:0;
+  overflow:hidden;
+  z-index:-1;
+}
+
+.heart{
+  position:absolute;
+  color:#ff8fa3;
+  font-size:20px;
+  animation:float 10s linear infinite;
+  opacity:.4;
+}
+
+@keyframes float{
+  from{ transform:translateY(100vh) rotate(0deg); }
+  to{ transform:translateY(-150px) rotate(360deg); }
+}
+</style>
+</head>
+<body>
+
+<div class="hearts" id="hearts"></div>
+
+<!-- HERO -->
+<section class="hero">
+  <h1>Para Mi Princesa 💗</h1>
+  <p>
+    He dedicado tiempo para mi niña preciosa, que ya cumple 18 añitos mi bebito UEEEE 💗. Un pequeño rincón hecho solo para ti.
+  </p>
+  <a href="#historia" class="btn">Entrar a Nuestra Historia</a>
 </section>
 
-<!-- RAZONES -->
+<!-- NUESTRA HISTORIA / TIMELINE -->
+<section id="historia" class="section">
+  <h2>Nuestra Historia</h2>
+  <div class="timeline">
 
-<section class="section">
+    <div class="card">
+      <h3>✨ El día que nos conocimos</h3>
+      <p>Fuiste para mí una persona muy pesada, vaya cotorra que no calla, ¡jijiji! Pero a medida que te iba conociendo, cuando quedamos esa primera vez... me di cuenta de que mis ojos reflejaban a mi alma gemela.</p>
+    </div>
 
-<h2>💗 Razones Por Las Que Te Quiero 💗</h2>
+    <div class="card">
+      <h3>💗 Momentos especiales</h3>
+      <p>No hay día en el que no quiera pasar tiempo contigo. Cada momento a tu lado se convierte automáticamente en lo más importante y bonito del día.</p>
+    </div>
 
-<div class="card">❤️ Porque tu sonrisa ilumina mis días.</div>
+    <div class="card">
+      <h3>📸 Nuestro sitio favorito</h3>
+      <p>Un horizonte de ensueño, una noche estelar, y una compañía tan maravillosa que hace de cada salida algo completamente inolvidable.</p>
+    </div>
 
-<div class="card">❤️ Porque cada momento contigo se vuelve especial.</div>
+    <div class="card">
+      <h3>🌍 Nuestro mejor recuerdo</h3>
+      <p>Ese instante exacto que me gustaría repetir mil veces contigo sin pensarlo dos veces.</p>
+    </div>
 
-<div class="card">❤️ Porque eres la persona con la que más me gusta hablar.</div>
+    <div class="card">
+      <h3>❤️ Y todo lo que nos queda</h3>
+      <p>Porque los 18 son solo el comienzo y lo mejor de nuestra historia aún está por escribirse.</p>
+    </div>
 
-<div class="card">❤️ Porque consigues sacarme una sonrisa incluso cuando no tengo ganas.</div>
-
-<div class="card">❤️ Porque siempre eres tú misma.</div>
-
-<div class="card">❤️ Porque eres mi lugar favorito.</div>
-
-<div class="card">❤️ Porque haces mejor mi vida.</div>
-
+  </div>
 </section>
 
-<!-- TIEMPO JUNTOS -->
-
+<!-- NUESTRAS FOTOS (GALERÍA AMPLIADA) -->
 <section class="section">
-
-<h2>⏳ Nuestro Tiempo Juntos ⏳</h2>
-
-<div class="card">
-
-<h3 id="diasJuntos">
-Muchos días ❤️
-</h3>
-
-<p>
-Y espero que sean muchísimos más.
-</p>
-
-</div>
-
+  <h2>Nuestros Mejores Momentos</h2>
+  <p style="margin-bottom: 30px; color: #666;">(Aquí puedes cambiar los enlaces de las fotos por los vuestros)</p>
+  
+  <div class="gallery">
+    <div class="gallery-item">
+      <img src="https://picsum.photos/500?1" alt="Foto 1">
+      <p>Nuestra primera cita</p>
+    </div>
+    <div class="gallery-item">
+      <img src="https://picsum.photos/500?2" alt="Foto 2">
+      <p>Risas infinitas</p>
+    </div>
+    <div class="gallery-item">
+      <img src="https://picsum.photos/500?3" alt="Foto 3">
+      <p>Un día inolvidable</p>
+    </div>
+    <div class="gallery-item">
+      <img src="https://picsum.photos/500?4" alt="Foto 4">
+      <p>Tú y yo</p>
+    </div>
+    <div class="gallery-item">
+      <img src="https://picsum.photos/500?5" alt="Foto 5">
+      <p>Casualidades bonitas</p>
+    </div>
+    <div class="gallery-item">
+      <img src="https://picsum.photos/500?6" alt="Foto 6">
+      <p>Te quiero</p>
+    </div>
+  </div>
 </section>
 
-<!-- PREMIOS -->
-
+<!-- NUEVO APARTADO: RAZONES POR LAS QUE TE QUIERO -->
 <section class="section">
-
-<h2>🏆 Premios Oficiales de Juls 🏆</h2>
-
-<div class="card">
-🥇 Mejor sonrisa del universo
-</div>
-
-<div class="card">
-🥇 Reina mundial de las cotorras
-</div>
-
-<div class="card">
-🥇 Persona favorita
-</div>
-
-<div class="card">
-🥇 Mejor compañera de aventuras
-</div>
-
-<div class="card">
-🥇 Dueña de mi corazón
-</div>
-
+  <h2>Razones por las que te amo</h2>
+  <div class="reasons-grid">
+    <div class="reason-card">
+      01. Tu sonrisa
+      <span>Es capaz de arreglar cualquiera de mis días grises al instante.</span>
+    </div>
+    <div class="reason-card">
+      02. Tu locura
+      <span>Me encantan tus ocurrencias y lo bien que lo pasamos juntos haciendo tonterías.</span>
+    </div>
+    <div class="reason-card">
+      03. Cómo me tratas
+      <span>La ternura y el cariño que me das no se comparan con nada en este mundo.</span>
+    </div>
+    <div class="reason-card">
+      04. Eres mi paz
+      <span>Contigo puedo ser 100% yo mismo sin miedo a nada.</span>
+    </div>
+  </div>
 </section>
 
-<!-- SUEÑOS -->
-
+<!-- CARTA -->
 <section class="section">
-
-<h2>🌎 Cosas Que Quiero Hacer Contigo 🌎</h2>
-
-<div class="card">
-✅ Ver más atardeceres contigo
-</div>
-
-<div class="card">
-✅ Viajar a lugares nuevos
-</div>
-
-<div class="card">
-✅ Crear miles de recuerdos
-</div>
-
-<div class="card">
-✅ Reírnos hasta que nos duela la barriga
-</div>
-
-<div class="card">
-✅ Seguir celebrando cumpleaños juntos
-</div>
-
-<div class="card">
-✅ Seguir construyendo nuestra historia
-</div>
-
+  <h2>Una Carta Para Ti</h2>
+  <div class="letter">
+    <p>Querida amor,</p><br>
+    <p>A veces es difícil encontrar las palabras correctas para explicar lo inmensamente importante que eres para mí. Has convertido días normales en recuerdos inolvidables, has estado ahí cuando más lo necesitaba y has llenado mi vida de momentos que jamás quiero olvidar.</p><br>
+    <p>Gracias por tu sonrisa, por tu cariño, por aguantar mis bromas y por todos los pequeños detalles que hacen que cada día a tu lado sea mágico.</p><br>
+    <p>Si algo tengo clarísimo, es que cada segundo contigo merece ser guardado para siempre en el corazón. Feliz cumpleaños, princesa.</p><br>
+    <p><strong>Te quiero muchísimo ❤️</strong></p>
+  </div>
 </section>
 
-<!-- MENSAJE RANDOM -->
-
+<!-- CUENTA ATRÁS -->
 <section class="section">
-
-<h2>💌 Mensaje Sorpresa 💌</h2>
-
-<button class="btn"
-onclick="mensajeRandom()">
-Abrir Mensaje
-</button>
-
-<p id="mensajeRandom"
-style="margin-top:25px;font-size:1.4rem;font-weight:bold;">
-</p>
-
+  <h2>Cuenta Atrás</h2>
+  <p style="margin-bottom: 25px; color: #666;">Para nuestro próximo viaje o cita especial juntos</p>
+  <div id="countdown" class="counter"></div>
 </section>
 
-<!-- LIBRO DE RECUERDOS -->
-
-<section class="section">
-
-<h2>📖 Nuestro Libro 📖</h2>
-
-<div class="card">
-
-<h3>Capítulo 1</h3>
-
-<p>
-El día que apareciste en mi vida.
-</p>
-
-</div>
-
-<div class="card">
-
-<h3>Capítulo 2</h3>
-
-<p>
-Las primeras conversaciones interminables.
-</p>
-
-</div>
-
-<div class="card">
-
-<h3>Capítulo 3</h3>
-
-<p>
-Las primeras risas juntos.
-</p>
-
-</div>
-
-<div class="card">
-
-<h3>Capítulo 4</h3>
-
-<p>
-Los recuerdos que ya hemos creado.
-</p>
-
-</div>
-
-<div class="card">
-
-<h3>Capítulo 5</h3>
-
-<p>
-Todo lo que todavía queda por vivir.
-</p>
-
-</div>
-
+<!-- FINAL -->
+<section class="final">
+  <h2>Te Quiero ❤️</h2>
+  <p>Gracias por formar parte de mi vida y por hacerla tan bonita.</p>
+  <br>
+  <button onclick="mostrarSorpresa()" class="btn">Abrir Sorpresa</button>
+  <p id="sorpresa" style="margin-top:30px; font-size:1.4rem; display:none; font-weight: 600;">
+    ¡Eres mi persona favorita y siempre lo serás, feliz mayoría de edad mi vida! ❤️✨
+  </p>
 </section>
 
-<!-- CURIOSIDADES -->
+<script>
+function mostrarSorpresa(){
+  const elemento = document.getElementById("sorpresa");
+  elemento.style.display = "block";
+  elemento.scrollIntoView({ behavior: 'smooth' });
+}
 
-<section class="section">
+// Cambia esta fecha por la de vuestro próximo evento o aniversario
+const targetDate = new Date("2027-06-01T00:00:00");
 
-<h2>🤭 Cosas Que Quizás No Sabías 🤭</h2>
+function updateCountdown(){
+  const now = new Date();
+  const distance = targetDate - now;
 
-<div class="card">
-💗 Siempre revisito nuestras fotos.
-</div>
+  if (distance < 0) {
+    document.getElementById("countdown").innerHTML = "¡L llegó el momento!";
+    return;
+  }
 
-<div class="card">
-💗 Me acuerdo de detalles que probablemente tú ni recuerdes.
-</div>
+  const days = Math.floor(distance/(1000*60*60*24));
+  const hours = Math.floor((distance%(1000*60*60*24))/(1000*60*60));
+  const minutes = Math.floor((distance%(1000*60*60))/(1000*60));
 
-<div class="card">
-💗 Hay días que una simple foto tuya me arregla el día.
-</div>
+  document.getElementById("countdown").innerHTML =
+    days + "d " + hours + "h " + minutes + "m";
+}
 
-<div class="card">
-💗 Sigues siendo una de las personas más importantes de mi vida.
-</div>
+setInterval(updateCountdown, 1000);
+updateCountdown();
 
-</section>
+// Corazones flotantes de fondo
+const heartsContainer = document.getElementById("hearts");
+for(let i=0; i<25; i++){
+  const heart = document.createElement("div");
+  heart.classList.add("heart");
+  heart.innerHTML = "❤️";
+  heart.style.left = Math.random() * 100 + "%";
+  heart.style.animationDuration = (6 + Math.random() * 8) + "s";
+  heart.style.fontSize = (15 + Math.random() * 20) + "px";
+  heartsContainer.appendChild(heart);
+}
+</script>
 
-<!-- CARTA SECRETA -->
-
-<section class="section">
-
-<h2>🔒 Carta Secreta 🔒</h2>
-
-<button class="btn"
-onclick="mostrarCarta()">
-Abrir Carta
-</button>
-
-<div id="cartaSecreta"
-class="letter"
-style="display:none;margin-top:30px;">
-
-<p>
-Si has llegado hasta aquí significa que has recorrido toda esta pequeña web.
-</p>
-
-<br>
-
-<p>
-Quiero que sepas que cada línea que hay aquí tiene una razón.
-</p>
-
-<p>
-No quería regalarte simplemente algo material.
-</p>
-
-<p>
-Quería regalarte tiempo.
-</p>
-
-<p>
-Porque para mí eres una persona que merece que alguien dedique horas enteras simplemente para verla sonreír.
-</p>
-
-<br>
-
-<p>
-Puede que esto sea solamente una página web.
-</p>
-
-<p>
-Pero detrás de cada línea de código hay una persona que te quiere muchísimo.
-</p>
-
-<br>
-
-<p>
-❤️ Feliz cumpleaños ❤️
-</p>
-
-</div>
-
-</section>
+</body>
+</html>
