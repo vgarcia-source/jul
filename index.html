@@ -212,7 +212,7 @@ document.getElementById("enterBtn").addEventListener("click",()=>revealSite("his
 document.getElementById("photosBtn").addEventListener("click",()=>revealSite("fotos"));
 
 // CAMBIA ESTA FECHA por la de vuestro próximo plan: formato AAAA-MM-DDTHH:MM:SS
-const targetDate=new Date("2020-01-01T00:00:00");
+const targetDate = new Date("2026-12-08T20:00:00");
 function updateCountdown(){
  const distance=targetDate.getTime()-Date.now(),el=document.getElementById("countdown"),label=document.getElementById("countLabel");
  if(Number.isNaN(targetDate.getTime())){label.textContent="Revisa la fecha configurada en el código.";return}
