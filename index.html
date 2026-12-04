@@ -2,409 +2,256 @@
 <html lang="es">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Para Mi Princesa 💗</title>
-
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#fff0f5">
+<meta name="description" content="Un pequeño rincón lleno de recuerdos, cariño y momentos especiales.">
+<title>Para mi princesa 💗</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&family=Dancing+Script:wght@700&display=swap" rel="stylesheet">
-
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Dancing+Script:wght@600;700&display=swap" rel="stylesheet">
 <style>
-*{
-  margin:0;
-  padding:0;
-  box-sizing:border-box;
-}
-
-html{
-  scroll-behavior:smooth;
-}
-
-body{
-  font-family:'Poppins',sans-serif;
-  background:#fff7f9;
-  color:#333;
-  overflow-x:hidden;
-}
-
-.hero{
-  height:100vh;
-  display:flex;
-  flex-direction:column;
-  justify-content:center;
-  align-items:center;
-  text-align:center;
-  padding:20px;
-  background:linear-gradient(135deg, #ff758f, #ff8fa3, #ffc2d1);
-  color:white;
-  position:relative;
-}
-
-.hero h1{
-  font-family:'Dancing Script',cursive;
-  font-size:4.5rem;
-  margin-bottom:20px;
-  text-shadow: 0 4px 10px rgba(0,0,0,0.1);
-}
-
-.hero p{
-  font-size:1.2rem;
-  max-width:400px;
-  line-height: 1.6;
-}
-
-.btn{
-  margin-top:30px;
-  padding:15px 35px;
-  border:none;
-  border-radius:40px;
-  background:white;
-  color:#ff4d6d;
-  font-size:1rem;
-  font-weight:bold;
-  cursor:pointer;
-  text-decoration:none;
-  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
-  transition: transform 0.3s, background 0.3s;
-}
-
-.btn:hover{
-  transform: scale(1.05);
-  background: #fff0f3;
-}
-
-.section{
-  padding:80px 20px;
-  text-align:center;
-  max-width: 1000px;
-  margin: auto;
-}
-
-.section h2{
-  font-family:'Dancing Script',cursive;
-  font-size:3.5rem;
-  margin-bottom:40px;
-  color:#ff4d6d;
-}
-
-.timeline{
-  max-width:700px;
-  margin:auto;
-}
-
-.card{
-  background:white;
-  margin:25px 0;
-  padding:30px;
-  border-radius:20px;
-  box-shadow:0 10px 25px rgba(0,0,0,0.06);
-  text-align: left;
-  border-left: 5px solid #ff758f;
-}
-
-.card h3{
-  color:#ff4d6d;
-  margin-bottom:12px;
-  font-size: 1.4rem;
-}
-
-.card p {
-  line-height: 1.7;
-  color: #555;
-}
-
-/* Rejilla de fotos ampliada */
-.gallery{
-  display:grid;
-  grid-template-columns:repeat(auto-fit, minmax(220px, 1fr));
-  gap:20px;
-  padding: 0 10px;
-}
-
-.gallery-item {
-  background: white;
-  padding: 10px;
-  border-radius: 15px;
-  box-shadow: 0 5px 15px rgba(0,0,0,0.05);
-}
-
-.gallery img{
-  width:100%;
-  aspect-ratio:1;
-  object-fit:cover;
-  border-radius:10px;
-  transition:.3s;
-}
-
-.gallery img:hover{
-  transform:scale(1.03);
-}
-
-.gallery-item p {
-  margin-top: 10px;
-  font-size: 0.9rem;
-  color: #666;
-}
-
-/* Razones por las que te quiero */
-.reasons-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-  gap: 20px;
-}
-
-.reason-card {
-  background: white;
-  padding: 25px;
-  border-radius: 15px;
-  box-shadow: 0 8px 20px rgba(0,0,0,0.05);
-  font-weight: 600;
-  color: #ff4d6d;
-}
-
-.reason-card span {
-  display: block;
-  font-weight: 300;
-  color: #666;
-  font-size: 0.95rem;
-  margin-top: 8px;
-}
-
-.letter{
-  max-width:750px;
-  margin:auto;
-  background:white;
-  padding:40px;
-  border-radius:20px;
-  text-align:left;
-  line-height:1.9;
-  box-shadow:0 10px 25px rgba(0,0,0,0.06);
-  font-size: 1.05rem;
-}
-
-.counter{
-  font-size:2.2rem;
-  font-weight:bold;
-  color:#ff4d6d;
-  background: white;
-  display: inline-block;
-  padding: 20px 40px;
-  border-radius: 20px;
-  box-shadow: 0 10px 25px rgba(0,0,0,0.05);
-}
-
-.final{
-  background:linear-gradient(135deg, #ff758f, #ff8fa3);
-  color:white;
-  padding:100px 20px;
-  text-align:center;
-}
-
-.final h2{
-  font-family:'Dancing Script',cursive;
-  font-size:4rem;
-  margin-bottom:20px;
-  color: white;
-}
-
-.hearts{
-  position:fixed;
-  width:100%;
-  height:100%;
-  pointer-events:none;
-  top:0;
-  left:0;
-  overflow:hidden;
-  z-index:-1;
-}
-
-.heart{
-  position:absolute;
-  color:#ff8fa3;
-  font-size:20px;
-  animation:float 10s linear infinite;
-  opacity:.4;
-}
-
-@keyframes float{
-  from{ transform:translateY(100vh) rotate(0deg); }
-  to{ transform:translateY(-150px) rotate(360deg); }
-}
+:root{--pink:#ff5f87;--rose:#ff8fab;--pale:#fff0f5;--cream:#fffafc;--ink:#392b32;--muted:#806d76;--white:#fff;--shadow:0 18px 50px #7b365014}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{font-family:"DM Sans",sans-serif;background:var(--cream);color:var(--ink);overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+button{font:inherit}
+.wrap{width:min(1100px,92%);margin:auto}
+.topbar{position:sticky;top:0;z-index:20;background:#fffafce8;backdrop-filter:blur(14px);border-bottom:1px solid #f8dce5}
+.nav{min-height:70px;display:flex;align-items:center;justify-content:space-between;gap:18px}
+.brand{font-family:"Dancing Script",cursive;font-size:1.8rem;color:var(--pink);font-weight:700}
+.navlinks{display:flex;gap:22px;align-items:center;font-size:.88rem;color:var(--muted)}
+.navlinks a:hover{color:var(--pink)}
+.menu-btn{display:none;border:0;background:var(--pale);color:var(--pink);border-radius:12px;padding:10px 13px}
+.hero{min-height:calc(100svh - 70px);display:grid;place-items:center;text-align:center;padding:70px 20px;position:relative;overflow:hidden;background:radial-gradient(ellipse at 20% 20%,#fff 0,transparent 42%),linear-gradient(135deg,#ffe4ec,#ffc6d6 52%,#fff0f5)}
+.hero:before,.hero:after{content:"";position:absolute;border-radius:50%;background:#ffffff60;filter:blur(1px)}
+.hero:before{width:260px;height:260px;top:-80px;right:-60px}.hero:after{width:190px;height:190px;bottom:-50px;left:-30px}
+.hero-inner{position:relative;z-index:1;max-width:780px}
+.eyebrow{display:inline-flex;gap:8px;align-items:center;border:1px solid #fff9;background:#ffffff80;border-radius:999px;padding:9px 15px;color:#a34460;font-size:.78rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase}
+h1,h2,.script{font-family:"Dancing Script",cursive}
+.hero h1{font-size:clamp(3.2rem,10vw,6.8rem);line-height:1.02;color:#b83f65;margin:24px 0}
+.hero p{font-size:clamp(1rem,2.4vw,1.2rem);line-height:1.8;color:#754858;max-width:620px;margin:auto}
+.actions{display:flex;justify-content:center;flex-wrap:wrap;gap:12px;margin-top:30px}
+.btn{display:inline-flex;justify-content:center;align-items:center;gap:9px;padding:14px 22px;border-radius:999px;border:1px solid transparent;background:var(--pink);color:white;font-weight:700;box-shadow:0 10px 25px #ff5f8730;transition:.25s;cursor:pointer}
+.btn:hover{transform:translateY(-3px);box-shadow:0 14px 30px #ff5f8740}
+.btn.secondary{background:#ffffffb8;color:#b83f65;border-color:#fff}
+.scroll-note{margin-top:42px;font-size:.8rem;color:#a34460}
+.section{padding:90px 0}
+.section.tint{background:linear-gradient(180deg,#fff1f6,#fffafc)}
+.section-head{text-align:center;max-width:700px;margin:0 auto 42px}
+.section-head .eyebrow{margin-bottom:14px}
+.section h2{font-size:clamp(2.5rem,6vw,4.2rem);color:#c44b70;line-height:1.05;margin-bottom:14px}
+.section-head p{color:var(--muted);line-height:1.75}
+.timeline{max-width:800px;margin:auto;position:relative}
+.timeline:before{content:"";position:absolute;left:20px;top:10px;bottom:10px;width:2px;background:#ffc2d2}
+.story{position:relative;margin:0 0 20px 55px;padding:25px 27px;background:white;border:1px solid #f9e3eb;border-radius:22px;box-shadow:var(--shadow)}
+.story:before{content:"";position:absolute;left:-44px;top:28px;width:16px;height:16px;background:var(--pink);border:5px solid #ffe4ec;border-radius:50%}
+.story small{color:var(--pink);font-weight:700;letter-spacing:.08em;text-transform:uppercase;font-size:.72rem}
+.story h3{margin:8px 0 9px;font-size:1.2rem}.story p{color:var(--muted);line-height:1.75}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.photo-card{background:white;padding:10px;border:1px solid #f8e3eb;border-radius:20px;box-shadow:var(--shadow);overflow:hidden;transition:.25s}
+.photo-card:hover{transform:translateY(-5px) rotate(-.3deg)}
+.photo-card img{width:100%;aspect-ratio:4/4.5;object-fit:cover;border-radius:13px;display:block;background:linear-gradient(135deg,#ffe3ec,#fff1f5)}
+.photo-card figcaption{padding:13px 8px 8px;text-align:center;color:#8a596b;font-weight:600;font-size:.9rem}
+.note{font-size:.85rem;color:var(--muted);text-align:center;margin-top:20px}
+.reason-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.reason{padding:24px;background:white;border:1px solid #f8e3eb;border-radius:20px;box-shadow:var(--shadow)}
+.reason .num{font-size:.75rem;color:var(--pink);font-weight:700;letter-spacing:.1em}
+.reason h3{margin:8px 0;color:#b83f65}.reason p{color:var(--muted);line-height:1.7}
+.quote{max-width:850px;margin:auto;padding:clamp(25px,6vw,50px);background:white;border:1px solid #f8e3eb;border-radius:28px;box-shadow:var(--shadow);line-height:1.95;color:#6d5260;font-size:1.02rem}
+.quote .signature{font-family:"Dancing Script",cursive;font-size:2rem;color:var(--pink);margin-top:22px}
+.count-panel{max-width:800px;margin:auto;background:linear-gradient(135deg,#ff7898,#f94f7c);color:white;border-radius:28px;padding:clamp(25px,6vw,48px);text-align:center;box-shadow:0 20px 45px #ff5f8730}
+.count-panel h3{font-family:"Dancing Script",cursive;font-size:2.4rem;margin-bottom:8px}
+.count-panel p{opacity:.9;line-height:1.6}
+.countdown{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:25px 0}
+.time-box{background:#ffffff22;border:1px solid #ffffff35;border-radius:16px;padding:15px 8px}
+.time-box strong{display:block;font-size:clamp(1.5rem,5vw,2.5rem);font-variant-numeric:tabular-nums}
+.time-box span{font-size:.75rem;text-transform:uppercase;letter-spacing:.08em}
+.surprise{max-width:700px;margin:25px auto 0;text-align:center}
+.gift-image{display:block;width:min(100%,520px);max-height:340px;object-fit:cover;margin:0 auto 22px;border-radius:22px;border:6px solid white;box-shadow:var(--shadow);background:linear-gradient(135deg,#ffe3ec,#fff1f5)}
+.btn:disabled{opacity:.72;cursor:not-allowed;transform:none;box-shadow:none}
+.surprise-msg{display:none;background:white;border-radius:20px;padding:24px;margin-top:18px;color:#a34460;line-height:1.8;box-shadow:var(--shadow)}
+.surprise-msg.show{display:block;animation:pop .4s ease}
+footer{padding:38px 20px;text-align:center;background:#fff0f5;color:#956778}
+footer .script{font-size:2rem;color:#c44b70;margin-bottom:8px}
+.hearts{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;overflow:hidden;z-index:0}
+.heart{position:absolute;color:#ff8fa3;font-size:20px;animation:float 10s linear infinite;opacity:.4}
+@keyframes float{from{transform:translateY(100vh) rotate(0deg)}to{transform:translateY(-150px) rotate(360deg)}}
+.site-content,footer{position:relative;z-index:1}
+.hero,.topbar{position:relative;z-index:2}
+[hidden]{display:none!important}
+@keyframes pop{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}
+.reveal.visible{opacity:1;transform:none}
+@media(max-width:760px){.menu-btn{display:block}.navlinks{display:none;position:absolute;top:70px;left:0;right:0;background:#fffafc;padding:18px 5%;border-bottom:1px solid #f8dce5;flex-direction:column;align-items:flex-start}.navlinks.open{display:flex}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.section{padding:65px 0}.hero{padding:55px 18px}.story{margin-left:43px;padding:21px}.timeline:before{left:15px}.story:before{left:-37px}}
+@media(max-width:440px){.grid,.reason-grid{grid-template-columns:1fr}.photo-card img{aspect-ratio:4/3}.countdown{gap:6px}.time-box{padding:12px 4px}.time-box span{font-size:.65rem}.btn{width:100%}.actions{width:min(100%,320px);margin-inline:auto;margin-top:25px}.hero h1{font-size:3.35rem}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation-duration:.01ms!important;transition-duration:.01ms!important}}
 </style>
 </head>
 <body>
+<div class="hearts" id="hearts" aria-hidden="true"></div>
+<header class="topbar">
+  <div class="wrap nav">
+    <a class="brand" href="#inicio">Para ti 💗</a>
+    <button class="menu-btn" id="menuBtn" aria-label="Abrir menú" aria-expanded="false">☰</button>
+    <nav class="navlinks" id="navlinks" aria-label="Navegación">
+      <a href="#historia">Nuestra historia</a><a href="#fotos">Recuerdos</a><a href="#razones">Razones</a><a href="#carta">La carta</a><a href="#sorpresa">Sorpresa</a>
+    </nav>
+  </div>
+</header>
 
-<div class="hearts" id="hearts"></div>
-
-<!-- HERO -->
-<section class="hero">
-  <h1>Para Mi Princesa 💗</h1>
-  <p>
-    He dedicado tiempo para mi niña preciosa, que ya cumple 18 añitos mi bebito UEEEE 💗. Un pequeño rincón hecho solo para ti.
-  </p>
-  <a href="#historia" class="btn">Entrar a Nuestra Historia</a>
-</section>
-
-<!-- NUESTRA HISTORIA / TIMELINE -->
-<section id="historia" class="section">
-  <h2>Nuestra Historia</h2>
-  <div class="timeline">
-
-    <div class="card">
-      <h3>✨ El día que nos conocimos</h3>
-      <p>Fuiste para mí una persona muy pesada, vaya cotorra que no calla, ¡jijiji! Pero a medida que te iba conociendo, cuando quedamos esa primera vez... me di cuenta de que mis ojos reflejaban a mi alma gemela.</p>
-    </div>
-
-    <div class="card">
-      <h3>💗 Momentos especiales</h3>
-      <p>No hay día en el que no quiera pasar tiempo contigo. Cada momento a tu lado se convierte automáticamente en lo más importante y bonito del día.</p>
-    </div>
-
-    <div class="card">
-      <h3>📸 Nuestro sitio favorito</h3>
-      <p>Un horizonte de ensueño, una noche estelar, y una compañía tan maravillosa que hace de cada salida algo completamente inolvidable.</p>
-    </div>
-
-    <div class="card">
-      <h3>🌍 Nuestro mejor recuerdo</h3>
-      <p>Ese instante exacto que me gustaría repetir mil veces contigo sin pensarlo dos veces.</p>
-    </div>
-
-    <div class="card">
-      <h3>❤️ Y todo lo que nos queda</h3>
-      <p>Porque los 18 son solo el comienzo y lo mejor de nuestra historia aún está por escribirse.</p>
-    </div>
-
+<main>
+<section class="hero" id="inicio">
+  <div class="hero-inner">
+    <span class="eyebrow">Un rincón hecho con cariño ✨</span>
+    <h1>Para Mi<br>Princesa 💗</h1>
+    <p>He dedicado tiempo para mi niña preciosa, que ya cumple 18 añitos mi bebito UEEEE 💗. Un pequeño rincón hecho solo para ti, lleno de recuerdos y de todo lo bonito que nos queda por vivir.</p>
+    <div class="actions"><button class="btn" id="enterBtn">💞 Entrar a nuestra historia</button><button class="btn secondary" id="photosBtn">📸 Ver nuestros recuerdos</button></div>
+    <div class="scroll-note">Desliza hacia abajo para descubrirlo ↓</div>
   </div>
 </section>
 
-<!-- NUESTRAS FOTOS (GALERÍA AMPLIADA) -->
-<section class="section">
-  <h2>Nuestros Mejores Momentos</h2>
-  <p style="margin-bottom: 30px; color: #666;">(Aquí puedes cambiar los enlaces de las fotos por los vuestros)</p>
-  
-  <div class="gallery">
-    <div class="gallery-item">
-      <img src="https://picsum.photos/500?1" alt="Foto 1">
-      <p>Nuestra primera cita</p>
-    </div>
-    <div class="gallery-item">
-      <img src="https://picsum.photos/500?2" alt="Foto 2">
-      <p>Risas infinitas</p>
-    </div>
-    <div class="gallery-item">
-      <img src="https://picsum.photos/500?3" alt="Foto 3">
-      <p>Un día inolvidable</p>
-    </div>
-    <div class="gallery-item">
-      <img src="https://picsum.photos/500?4" alt="Foto 4">
-      <p>Tú y yo</p>
-    </div>
-    <div class="gallery-item">
-      <img src="https://picsum.photos/500?5" alt="Foto 5">
-      <p>Casualidades bonitas</p>
-    </div>
-    <div class="gallery-item">
-      <img src="https://picsum.photos/500?6" alt="Foto 6">
-      <p>Te quiero</p>
+<div id="siteContent" class="site-content" hidden>
+<section class="section" id="historia">
+  <div class="wrap">
+    <div class="section-head reveal"><span class="eyebrow">Capítulo a capítulo</span><h2>Nuestra Historia</h2><p>Un montón de pequeños momentos que, juntos, significan muchísimo.</p></div>
+    <div class="timeline">
+      <article class="story reveal"><small>Capítulo 01 · El comienzo</small><h3>✨ El día que nos conocimos</h3><p>Fuiste para mí una persona muy pesada, vaya cotorra que no calla, ¡jijiji! Pero a medida que te iba conociendo, cuando quedamos esa primera vez... me di cuenta de que mis ojos reflejaban a mi alma gemela.</p></article>
+      <article class="story reveal"><small>Capítulo 02 · Recuerdos</small><h3>💗 Momentos especiales</h3><p>No hay día en el que no quiera pasar tiempo contigo. Cada momento a tu lado se convierte automáticamente en lo más importante y bonito del día.</p></article>
+      <article class="story reveal"><small>Capítulo 03 · Nuestro lugar</small><h3>🌙 Nuestro sitio favorito</h3><p>Un horizonte de ensueño, una noche estelar, y una compañía tan maravillosa que hace de cada salida algo completamente inolvidable.</p></article>
+      <article class="story reveal"><small>Capítulo 04 · Un recuerdo eterno</small><h3>🌍 Nuestro mejor recuerdo</h3><p>Ese instante exacto que me gustaría repetir mil veces contigo sin pensarlo dos veces.</p></article>
+      <article class="story reveal"><small>Capítulo 05 · Lo que viene</small><h3>❤️ Y todo lo que nos queda</h3><p>Porque los 18 son solo el comienzo y lo mejor de nuestra historia aún está por escribirse.</p></article>
     </div>
   </div>
 </section>
 
-<!-- NUEVO APARTADO: RAZONES POR LAS QUE TE QUIERO -->
-<section class="section">
-  <h2>Razones por las que te amo</h2>
-  <div class="reasons-grid">
-    <div class="reason-card">
-      01. Tu sonrisa
-      <span>Es capaz de arreglar cualquiera de mis días grises al instante.</span>
-    </div>
-    <div class="reason-card">
-      02. Tu locura
-      <span>Me encantan tus ocurrencias y lo bien que lo pasamos juntos haciendo tonterías.</span>
-    </div>
-    <div class="reason-card">
-      03. Cómo me tratas
-      <span>La ternura y el cariño que me das no se comparan con nada en este mundo.</span>
-    </div>
-    <div class="reason-card">
-      04. Eres mi paz
-      <span>Contigo puedo ser 100% yo mismo sin miedo a nada.</span>
+<section class="section tint" id="fotos">
+  <div class="wrap">
+    <div class="section-head reveal"><span class="eyebrow">Nuestra pequeña colección</span><h2>Los mejores momentos</h2><p>Hay recuerdos que merecen quedarse para siempre. He puesto mis fotos favoritas juntos.</p></div>
+    <div class="grid">
+      <figure class="photo-card reveal"><img src="assets/images/recuerdo-1.jpg" alt="Foto de nuestra primera cita" loading="lazy"><figcaption>Nuestra primera cita 💕</figcaption></figure>
+      <figure class="photo-card reveal"><img src="assets/images/recuerdo-2.jpg" alt="Un recuerdo lleno de risas" loading="lazy"><figcaption>Risas infinitas 😂</figcaption></figure>
+      <figure class="photo-card reveal"><img src="assets/images/recuerdo-3.jpg" alt="Un día inolvidable juntos" loading="lazy"><figcaption>Un día inolvidable ✨</figcaption></figure>
+      <figure class="photo-card reveal"><img src="assets/images/recuerdo-4.jpg" alt="Una foto de los dos" loading="lazy"><figcaption>Tú y yo 🫶</figcaption></figure>
+      <figure class="photo-card reveal"><img src="assets/images/recuerdo-5.jpg" alt="Una casualidad bonita" loading="lazy"><figcaption>Casualidades bonitas 🌷</figcaption></figure>
+      <figure class="photo-card reveal"><img src="assets/images/recuerdo-6.jpg" alt="Un momento especial" loading="lazy"><figcaption>Te quiero 💗</figcaption></figure>
     </div>
   </div>
 </section>
 
-<!-- CARTA -->
-<section class="section">
-  <h2>Una Carta Para Ti</h2>
-  <div class="letter">
-    <p>Querida amor,</p><br>
-    <p>A veces es difícil encontrar las palabras correctas para explicar lo inmensamente importante que eres para mí. Has convertido días normales en recuerdos inolvidables, has estado ahí cuando más lo necesitaba y has llenado mi vida de momentos que jamás quiero olvidar.</p><br>
-    <p>Gracias por tu sonrisa, por tu cariño, por aguantar mis bromas y por todos los pequeños detalles que hacen que cada día a tu lado sea mágico.</p><br>
-    <p>Si algo tengo clarísimo, es que cada segundo contigo merece ser guardado para siempre en el corazón. Feliz cumpleaños, princesa.</p><br>
-    <p><strong>Te quiero muchísimo ❤️</strong></p>
+<section class="section" id="razones">
+  <div class="wrap">
+    <div class="section-head reveal"><span class="eyebrow">Por esto significas tanto para mi</span><h2>Razones por las que te quiero</h2><p>Podría escribir muchísimas más, pero no acabaria nunca. 💗</p></div>
+    <div class="reason-grid">
+      <article class="reason reveal"><span class="num">01 / TU SONRISA</span><h3>Tu mirada ☀️</h3><p>Es capaz de arreglar cualquiera de mis días grises al instante.</p></article>
+      <article class="reason reveal"><span class="num">02 / TU LOCURA</span><h3>Tu locura 🤪</h3><p>Me encanta cuando te vuelves locaaa y lo bien que lo pasamos juntos haciendo tonterías.</p></article>
+      <article class="reason reveal"><span class="num">03 / TU CARIÑO</span><h3>Cómo me tratas 🩷</h3><p>El cariño que me das, cuando me animas, cuando no me paras de besuquear ni de abrazar no las puedo comparar con nada en este mundo.</p></article>
+      <article class="reason reveal"><span class="num">04 / TU ESENCIA</span><h3>Eres mi paz 🌸</h3><p>Contigo puedo ser 100% yo mismo sin miedo a nada.</p></article>
+      <article class="reason reveal"><span class="num">05 / TUS DETALLES</span><h3>Las pequeñas cosas 🎀</h3><p>Esos gestos que tienes comigo, esos detallitos echos por ti son para mi lo mas grande.</p></article>
+      <article class="reason reveal"><span class="num">06 / NOSOTROS</span><h3>Lo que compartimos 💫</h3><p>Me encanta jugar contigo ya sea en el pc o juntos, salir a dar una vuelta, hacer todo lo que nos gusta juntos.</p></article>
+    </div>
   </div>
 </section>
 
-<!-- CUENTA ATRÁS -->
-<section class="section">
-  <h2>Cuenta Atrás</h2>
-  <p style="margin-bottom: 25px; color: #666;">Para nuestro próximo viaje o cita especial juntos</p>
-  <div id="countdown" class="counter"></div>
+<section class="section tint" id="carta">
+  <div class="wrap">
+    <div class="section-head reveal"><span class="eyebrow">Unas palabras de corazón</span><h2>Una carta para ti</h2></div>
+    <article class="quote reveal">
+      <p>Hola mi amorsitoo,</p>
+      <p>Te he echo esta carta solo dedicada para ti, para demostrarte todo mi amor i mi cariño, porque eres la mujer de mis sueños. Eres la persona que mas feliz y alegria me trae cdia a dia. </p>
+      <p></p>
+      <p></p>
+      <p><strong>Te quiero muchísimo preciosaa 💗</strong></p>
+      <div class="signature">Con todo mi cariño 💌</div>
+    </article>
+  </div>
 </section>
 
-<!-- FINAL -->
-<section class="final">
-  <h2>Te Quiero ❤️</h2>
-  <p>Gracias por formar parte de mi vida y por hacerla tan bonita.</p>
-  <br>
-  <button onclick="mostrarSorpresa()" class="btn">Abrir Sorpresa</button>
-  <p id="sorpresa" style="margin-top:30px; font-size:1.4rem; display:none; font-weight: 600;">
-    ¡Eres mi persona favorita y siempre lo serás, feliz mayoría de edad mi vida! ❤️✨
-  </p>
+<section class="section" id="cuenta">
+  <div class="wrap">
+    <div class="section-head reveal"><span class="eyebrow">Un día que esperamos</span><h2>Cuenta atrás</h2><p>Para una sorpresitaa.</p></div>
+    <div class="count-panel reveal"><h3>¡Cada vez un poquito más cerca! 💗</h3><p id="countLabel">Preparando la cuenta atrás…</p>
+      <div class="countdown" id="countdown" aria-live="polite">
+        <div class="time-box"><strong>--</strong><span>Días</span></div><div class="time-box"><strong>--</strong><span>Horas</span></div><div class="time-box"><strong>--</strong><span>Minutos</span></div><div class="time-box"><strong>--</strong><span>Segundos</span></div>
+      </div>
+      <p> Fecha para nuestro próximo plan especial!!</p>
+    </div>
+  </div>
 </section>
+
+<section class="section tint" id="sorpresa">
+  <div class="wrap">
+    <div class="section-head reveal"><span class="eyebrow">Psst… hay algo más</span><h2>Una pequeña sorpresa</h2><p>Un último mensajito escondido para ti.</p></div>
+    <div class="surprise reveal">
+      <button class="btn" id="surpriseBtn" disabled aria-describedby="lockNote">🔒 Abrir sorpresa</button>
+      <p id="lockNote" class="note">La sorpresa está cerrada… ¡se desbloqueará cuando la cuenta atrás llegue a cero! 💗</p>
+      <button class="btn" id="testSurpriseBtn" style="margin-top:12px;background:#a77ac8">🧪 Botón de prueba (temporal)</button>
+      <p class="note" style="font-size:.8rem;margin-top:8px">Este botón es solo para probar cómo se verá el regalo. Lo quitaremos después.</p>
+      <div id="giftReveal" hidden>
+        <img class="gift-image" src="assets/images/regalo-spa.jpg" alt="Regalo sorpresa: experiencia de spa con masaje" loading="lazy">
+        <p class="note" style="margin:0 0 18px">Un regalo para desconectar, relajarte y disfrutar 💆‍♀️🌸</p>
+        <div class="surprise-msg show" id="surpriseMsg">¡Sorpresa, preciosaa! 💗 Te he echo un regalo, una experiencia de spa con masaje para que podamos relajarnos juntos, desconectar y disfrutar de un momento solo para nosotros dos. Te amoo muchoo guapaa.💗 ¡Feliz cumpleaños! 💗✨</div>
+      </div>
+    </div>
+  </div>
+</section>
+</div>
+</main>
+<footer id="siteFooter" hidden><div class="script">Hecho con mucho cariño 💗</div><p>Un rincón de nuestros recuerdos · Para mi princesa</p><p style="margin-top:10px;font-size:.78rem">© <span id="year"></span> · Siempre hay algo bonito que recordar</p></footer>
 
 <script>
-function mostrarSorpresa(){
-  const elemento = document.getElementById("sorpresa");
-  elemento.style.display = "block";
-  elemento.scrollIntoView({ behavior: 'smooth' });
+const menuBtn=document.getElementById("menuBtn"),navlinks=document.getElementById("navlinks");
+menuBtn.addEventListener("click",()=>{const open=navlinks.classList.toggle("open");menuBtn.setAttribute("aria-expanded",String(open));menuBtn.textContent=open?"✕":"☰";});
+navlinks.querySelectorAll("a").forEach(a=>a.addEventListener("click",()=>{siteContent.hidden=false;siteFooter.hidden=false;navlinks.classList.remove("open");menuBtn.setAttribute("aria-expanded","false");menuBtn.textContent="☰";}));
+const siteContent=document.getElementById("siteContent"),siteFooter=document.getElementById("siteFooter");
+function revealSite(target="historia"){
+ siteContent.hidden=false;siteFooter.hidden=false;
+ document.getElementById(target).scrollIntoView({behavior:"smooth",block:"start"});
 }
+document.getElementById("enterBtn").addEventListener("click",()=>revealSite("historia"));
+document.getElementById("photosBtn").addEventListener("click",()=>revealSite("fotos"));
 
-// Cambia esta fecha por la de vuestro próximo evento o aniversario
-const targetDate = new Date("2027-06-01T00:00:00");
-
+// CAMBIA ESTA FECHA por la de vuestro próximo plan: formato AAAA-MM-DDTHH:MM:SS
+const targetDate=new Date("2026-12-08T20:00:00");
 function updateCountdown(){
-  const now = new Date();
-  const distance = targetDate - now;
-
-  if (distance < 0) {
-    document.getElementById("countdown").innerHTML = "¡L llegó el momento!";
-    return;
-  }
-
-  const days = Math.floor(distance/(1000*60*60*24));
-  const hours = Math.floor((distance%(1000*60*60*24))/(1000*60*60));
-  const minutes = Math.floor((distance%(1000*60*60))/(1000*60));
-
-  document.getElementById("countdown").innerHTML =
-    days + "d " + hours + "h " + minutes + "m";
+ const distance=targetDate.getTime()-Date.now(),el=document.getElementById("countdown"),label=document.getElementById("countLabel");
+ if(Number.isNaN(targetDate.getTime())){label.textContent="Revisa la fecha configurada en el código.";return}
+ if(distance<=0){
+  label.textContent="¡Ha llegado el momento! La sorpresa ya está desbloqueada 💗";
+  el.innerHTML='<div class="time-box" style="grid-column:1/-1"><strong>¡Ya!</strong><span>¡Es hora de descubrir tu regalo!</span></div>';
+  const btn=document.getElementById("surpriseBtn");
+  btn.disabled=false;btn.textContent="🎁 Abrir sorpresa";
+  document.getElementById("lockNote").textContent="¡Ya puedes descubrir tu regalo! 💕";
+  return;
+ }
+ label.textContent="Falta exactamente…";
+ const vals=[Math.floor(distance/86400000),Math.floor(distance%86400000/3600000),Math.floor(distance%3600000/60000),Math.floor(distance%60000/1000)];
+ const names=["Días","Horas","Minutos","Segundos"];
+ el.innerHTML=vals.map((v,i)=>`<div class="time-box"><strong>${v}</strong><span>${names[i]}</span></div>`).join("");
 }
+updateCountdown();setInterval(updateCountdown,1000);
+const giftReveal=document.getElementById("giftReveal");
+function toggleGiftReveal(button){giftReveal.hidden=!giftReveal.hidden;button.textContent=giftReveal.hidden?(button.id==="testSurpriseBtn"?"🧪 Botón de prueba (temporal)":"🎁 Abrir sorpresa"): (button.id==="testSurpriseBtn"?"🙈 Ocultar prueba":"💗 Cerrar sorpresa");}
+document.getElementById("surpriseBtn").addEventListener("click",()=>{if(Date.now()<targetDate.getTime())return;toggleGiftReveal(document.getElementById("surpriseBtn"));});
+document.getElementById("testSurpriseBtn").addEventListener("click",()=>toggleGiftReveal(document.getElementById("testSurpriseBtn")));
+document.getElementById("year").textContent=new Date().getFullYear();
 
-setInterval(updateCountdown, 1000);
-updateCountdown();
+// Animaciones discretas al aparecer en pantalla
+const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add("visible");observer.unobserve(entry.target)}}),{threshold:.12});
+document.querySelectorAll(".reveal").forEach(el=>observer.observe(el));
 
-// Corazones flotantes de fondo
-const heartsContainer = document.getElementById("hearts");
-for(let i=0; i<25; i++){
-  const heart = document.createElement("div");
-  heart.classList.add("heart");
-  heart.innerHTML = "❤️";
-  heart.style.left = Math.random() * 100 + "%";
-  heart.style.animationDuration = (6 + Math.random() * 8) + "s";
-  heart.style.fontSize = (15 + Math.random() * 20) + "px";
+// Corazones flotantes al estilo de la versión original
+if(!matchMedia("(prefers-reduced-motion: reduce)").matches){
+ const heartsContainer=document.getElementById("hearts");
+ for(let i=0;i<25;i++){
+  const heart=document.createElement("div");
+  heart.classList.add("heart");heart.textContent="❤️";
+  heart.style.left=Math.random()*100+"%";
+  heart.style.animationDuration=(6+Math.random()*8)+"s";
+  heart.style.fontSize=(15+Math.random()*20)+"px";
   heartsContainer.appendChild(heart);
+ }
 }
 </script>
-
 </body>
 </html>
